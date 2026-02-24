@@ -1,0 +1,58 @@
+🔧 Loading environment from .env...
+📚 Active Recall Study System
+==============================
+
+📝 Study notes directory: /Users/kyong/.openclaw/workspace/projects/study_server/notes
+
+📦 Installing dependencies...
+WARNING: You are using pip version 21.2.4; however, version 26.0.1 is available.
+You should consider upgrading via the '/Users/kyong/.openclaw/workspace/projects/study_server/venv/bin/python3 -m pip install --upgrade pip' command.
+
+🚀 Starting Study Server...
+
+URLs:
+  📊 Dashboard: http://localhost:8081/dashboard
+  📖 API Docs:   http://localhost:8081/docs
+  🌐 API Base:   http://localhost:8081
+
+Press Ctrl+C to stop
+
+INFO:     Will watch for changes in these directories: ['/Users/kyong/.openclaw/workspace/projects/study_server']
+INFO:     Uvicorn running on http://0.0.0.0:8081 (Press CTRL+C to quit)
+INFO:     Started reloader process [88109] using WatchFiles
+INFO:     Started server process [88111]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:57217 - "GET /dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57629 - "GET / HTTP/1.1" 200 OK
+INFO:     50.116.26.161:40984 - "GET / HTTP/1.1" 200 OK
+INFO:     45.79.181.251:46246 - "GET / HTTP/1.1" 200 OK
+INFO:     45.79.172.21:22878 - "GET / HTTP/1.1" 200 OK
+INFO:     211.234.200.232:60991 - "GET /dashboard HTTP/1.1" 200 OK
+INFO:     211.234.200.232:60992 - "GET /dashboard HTTP/1.1" 200 OK
+INFO:     211.234.200.232:60994 - "GET /cards/2026-02-13_devops-deployment-stages HTTP/1.1" 200 OK
+INFO:     211.234.200.232:60996 - "GET /cards/2026-02-24_vscode-server-setup HTTP/1.1" 200 OK
+INFO:     211.234.201.130:61036 - "GET /cards/2026-02-24_python-setup-review HTTP/1.1" 200 OK
+INFO:     211.234.201.244:61037 - "GET /dashboard HTTP/1.1" 200 OK
+INFO:     211.234.201.210:61039 - "GET /cards/2026-02-24_openclaw-skill-activation HTTP/1.1" 200 OK
+INFO:     211.234.200.222:51981 - "GET /dashboard HTTP/1.1" 200 OK
+WARNING:  Invalid HTTP request received.
+INFO:     211.234.201.188:57268 - "GET /cards/2026-02-24_port-check-and-kill HTTP/1.1" 200 OK
+INFO:     211.234.201.188:57274 - "GET /cards/2026-02-24_port-check-and-kill/edit HTTP/1.1" 200 OK
+INFO:     211.234.201.188:57276 - "GET /cards/2026-02-24_port-check-and-kill HTTP/1.1" 200 OK
+INFO:     211.234.201.188:57278 - "GET /cards/2026-02-24_port-check-and-kill/edit HTTP/1.1" 200 OK
+INFO:     211.234.201.188:57279 - "POST /cards/2026-02-24_port-check-and-kill/save HTTP/1.1" 200 OK
+INFO:     211.234.201.188:57281 - "GET /cards/2026-02-24_port-check-and-kill HTTP/1.1" 200 OK
+INFO:     211.234.201.188:11491 - "GET /cards/2026-02-24_port-check-and-kill/edit HTTP/1.1" 200 OK
+INFO:     211.234.201.188:57284 - "POST /cards/2026-02-24_port-check-and-kill/save HTTP/1.1" 200 OK
+INFO:     211.234.201.188:28720 - "GET /cards/2026-02-24_port-check-and-kill HTTP/1.1" 200 OK
+INFO:     211.234.201.188:15168 - "GET /cards/2026-02-24_port-check-and-kill/edit HTTP/1.1" 200 OK
+INFO:     211.234.201.188:46070 - "POST /cards/2026-02-24_port-check-and-kill/save HTTP/1.1" 200 OK
+INFO:     211.234.201.188:42510 - "GET /cards/2026-02-24_port-check-and-kill HTTP/1.1" 200 OK
+INFO:     211.234.201.188:57327 - "GET /cards/2026-02-24_port-check-and-kill/edit HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55342 - "GET / HTTP/1.1" 200 OK
+INFO:     211.234.201.96:57281 - "GET /cards/2026-02-24_port-check-and-kill HTTP/1.1" 200 OK
+INFO:     211.234.200.130:46048 - "GET /cards/2026-02-24_port-check-and-kill/edit HTTP/1.1" 200 OK
+INFO:     211.234.200.130:4524 - "GET /cards/2026-02-24_port-check-and-kill HTTP/1.1" 200 OK
+INFO:     211.234.200.130:1071 - "GET /dashboard HTTP/1.1" 200 OK
+INFO:     211.234.200.130:25265 - "GET /cards/2026-02-24_openclaw-skills-analysis HTTP/1.1" 200 OK
